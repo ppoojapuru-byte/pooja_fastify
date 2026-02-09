@@ -1,0 +1,10 @@
+<h2>Products</h2>
+<table border="1">
+<tr><th>Name</th><th>Price</th></tr>
+<% products.forEach(p => { %>
+<tr>
+<td><%= p.product_id %></td>
+<td><%= p.product_name %></td>
+</tr>
+<% }) %>
+</table>

@@ -1,0 +1,32 @@
+<%- include('./partials/header') %>
+
+
+<div class="container mt-4">
+  <h3>Create Address</h3>
+
+  <div id="msgBox"></div>
+
+  <form id="addressForm">
+
+    <div class="mb-3">
+      <label class="form-label">Street</label>
+      <input type="text" id="street" class="form-control">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">City</label>
+      <input type="text" id="city" class="form-control">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Pincode</label>
+      <input type="text" id="pincode" class="form-control">
+    </div>
+
+    <button type="submit" class="btn btn-danger">Create Address</button>
+  </form>
+</div>
+
+<script src="/public/addressvalidators.js"></script>
+
+<%- include('./partials/footer') %>
